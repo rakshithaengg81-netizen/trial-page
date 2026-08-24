@@ -1,0 +1,48 @@
+body{
+    
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.card{
+    width:80%;
+    height:500px;
+    background-image:url(https://lh3.googleusercontent.com/grass-cs/ACvplmPUCgnwedSvUJkcBQKI4eZWHWDR14LyINDgXf-TZy7l4vC_LsipLaydbYOlPeotw91UomIWks0ycEnp1oBRhzc7cGWfU5YSYSd3kbgLreQLPz9pkOj1VkdfFkNQRulfhIRXx9bpAg=s680-w680-h510-rw);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin:auto;
+    color:white;
+    text-align:center;
+    border-radius: 15px;
+}
+.photo{
+     width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border:3px solid white;
+}
+
+.personal-card{
+    background:rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+    color:white;
+}
+.details p{
+    background: rgba(0,0,0,0.45);
+    padding:15px;
+    border-radius:10px;
+    margin:10px 0;
+}
+hr{
+    background-color: brown;
+    border-color: brown;
+    height: 2px;
+    margin:auto;
+    padding:0%;
+
+
+}
